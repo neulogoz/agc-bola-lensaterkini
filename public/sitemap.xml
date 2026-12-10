@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2026-12-10T02:29:47+00:00</lastmod>
+        <lastmod>2026-12-10T19:20:14+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -56,13 +56,13 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2026-12-10T02:29:47+00:00</lastmod>
+        <lastmod>2026-12-10T19:20:14+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2026-12-10T02:29:47+00:00</lastmod>
+        <lastmod>2026-12-10T19:20:14+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -122,7 +122,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2026-12-10T02:29:47+00:00</lastmod>
+        <lastmod>2026-12-10T19:20:14+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -171,6 +171,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/enzo-maresca-tegaskan-gelar-juara-manchester-city-sama-sekali-tidak-ternodai.html</loc>
         <lastmod>2026-10-09T15:03:18+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/gol-spektakuler-kylian-mbappe-buat-jose-mourinho-kehabisan-kata-kata-itu-benar-benar-gila.html</loc>
+        <lastmod>2026-12-10T19:20:14+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -567,6 +573,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/uefa-beri-ultimatum-dua-pekan-untuk-gianni-infantino-tuntut-transparansi-dokumen-kunci-fifa.html</loc>
         <lastmod>2026-10-20T09:07:42+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/sihir-kylian-mbappe-tenggelamkan-arsenal-tegaskan-status-real-madrid-sebagai-raja-eropa.html</loc>
+        <lastmod>2026-12-10T19:16:12+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1035,6 +1047,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/torehkan-hat-trick-perdana-bradley-barcola-pimpin-pesta-gol-liverpool-atas-lask-di-liga-champions.html</loc>
         <lastmod>2026-10-16T03:10:13+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/revolusi-besar-liga-arab-saudi-kuota-pemain-asing-bakal-naik-menjadi-16-mulai-musim-2028-2029.html</loc>
+        <lastmod>2026-12-10T19:18:03+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
