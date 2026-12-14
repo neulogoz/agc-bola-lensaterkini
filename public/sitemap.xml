@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2026-12-13T11:43:25+00:00</lastmod>
+        <lastmod>2026-12-14T03:16:13+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -56,13 +56,13 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2026-12-13T11:43:25+00:00</lastmod>
+        <lastmod>2026-12-14T03:16:13+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2026-12-13T11:43:25+00:00</lastmod>
+        <lastmod>2026-12-14T03:16:13+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -121,8 +121,14 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://bola.lensaterkini.my.id/berita/pochettino-pasang-badan-untuk-ayden-heaven-tim-medis-tegaskan-tidak-ada-gegar-otak.html</loc>
+        <lastmod>2026-12-14T03:15:43+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2026-12-13T11:43:25+00:00</lastmod>
+        <lastmod>2026-12-14T03:16:13+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1405,6 +1411,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://bola.lensaterkini.my.id/berita/bela-vinicius-junior-usai-cetak-gol-indah-jose-mourinho-minta-publik-berikan-ketenangan.html</loc>
+        <lastmod>2026-12-14T03:15:56+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://bola.lensaterkini.my.id/berita/kejutan-piala-fa-carlisle-united-singkirkan-pemuncak-klasemen-league-two-salford-city.html</loc>
         <lastmod>2026-11-07T19:54:59+00:00</lastmod>
         <changefreq>daily</changefreq>
@@ -1911,6 +1923,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/drama-derbi-belanda-laga-vitesse-vs-de-graafschap-dibatalkan-usai-suporter-adang-bus-tim-sendiri.html</loc>
         <lastmod>2026-11-09T04:48:57+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/taklukkan-spanyol-3-1-timnas-italia-u-17-raih-gelar-juara-dan-bawa-angin-segar-di-panggung-dunia.html</loc>
+        <lastmod>2026-12-14T03:16:13+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
