@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2026-12-17T14:57:00+00:00</lastmod>
+        <lastmod>2026-12-17T20:22:35+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -62,13 +62,13 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2026-12-17T14:57:00+00:00</lastmod>
+        <lastmod>2026-12-17T20:22:35+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2026-12-17T14:57:00+00:00</lastmod>
+        <lastmod>2026-12-17T20:22:35+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -134,7 +134,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2026-12-17T14:57:00+00:00</lastmod>
+        <lastmod>2026-12-17T20:22:35+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1425,6 +1425,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bawa-busur-dan-anak-panah-di-tempat-wisata-bek-newcastle-amar-dedic-diperiksa-polisi.html</loc>
         <lastmod>2026-11-06T19:19:54+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/matheus-cunha-tegaskan-manchester-united-sangat-mampu-tumbangkan-arsenal-di-emirates.html</loc>
+        <lastmod>2026-12-17T20:22:35+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
