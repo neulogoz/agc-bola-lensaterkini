@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2026-12-18T10:23:48+00:00</lastmod>
+        <lastmod>2026-12-18T17:27:58+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -141,6 +141,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/andoni-iraola-tanggapi-santai-paceklik-gol-dan-cemoohan-suporter-usai-ditahan-imbang-leeds.html</loc>
         <lastmod>2026-12-12T23:42:24+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/biarkan-saja-degradasi-mengapa-sebagian-suporter-manchester-united-rela-timnya-turun-kasta.html</loc>
+        <lastmod>2026-12-18T17:27:58+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1129,6 +1135,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://bola.lensaterkini.my.id/berita/minim-menit-bermain-di-real-madrid-endrick-minta-hengkang-pada-bursa-transfer-januari.html</loc>
+        <lastmod>2026-12-18T17:24:37+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://bola.lensaterkini.my.id/berita/kombinasi-amarah-dan-keyakinan-noni-madueke-bukti-nyata-lebih-dari-sekadar-penyelesai-akhir-di-arsenal.html</loc>
         <lastmod>2026-10-18T22:13:37+00:00</lastmod>
         <changefreq>daily</changefreq>
@@ -1334,7 +1346,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2026-12-18T10:23:48+00:00</lastmod>
+        <lastmod>2026-12-18T17:27:58+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1916,13 +1928,19 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2026-12-18T10:23:48+00:00</lastmod>
+        <lastmod>2026-12-18T17:27:58+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/david-raya-alami-cedera-saat-arsenal-ditahan-imbang-newcastle-mikel-arteta-cemas.html</loc>
         <lastmod>2026-11-22T15:57:58+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/kabar-pengambilalihan-derby-county-john-eustace-tuntut-keterbukaan-dan-kejujuran.html</loc>
+        <lastmod>2026-12-18T17:27:12+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2210,7 +2228,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2026-12-18T10:23:48+00:00</lastmod>
+        <lastmod>2026-12-18T17:27:58+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
