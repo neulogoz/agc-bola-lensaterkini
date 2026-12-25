@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2026-12-25T04:47:27+00:00</lastmod>
+        <lastmod>2026-12-25T15:38:37+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -285,6 +285,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/kembali-ke-akar-rumput-jack-wilshere-serap-ilmu-mikel-arteta-demi-menginspirasi-pemain-muda.html</loc>
         <lastmod>2026-10-03T09:40:34+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/resmi-capai-kesepakatan-tottenham-hotspur-lepas-richarlison-ke-klub-turki-trabzonspor.html</loc>
+        <lastmod>2026-12-25T15:29:55+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -873,6 +879,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/marc-cucurella-pasang-badan-untuk-real-madrid-asuhan-jose-mourinho-terlalu-dini-menghakimi.html</loc>
         <lastmod>2026-10-03T19:00:59+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/mengenang-para-cult-hero-premier-league-dari-tony-yeboah-hingga-paulo-wanchope.html</loc>
+        <lastmod>2026-12-25T15:38:37+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1496,7 +1508,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2026-12-25T04:47:27+00:00</lastmod>
+        <lastmod>2026-12-25T15:38:37+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1707,6 +1719,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bos-regulator-independen-sepak-bola-inggris-tegaskan-siap-hadapi-manchester-city.html</loc>
         <lastmod>2026-11-26T00:03:32+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/mengenang-boxing-day-1963-hari-paling-gila-dalam-sejarah-sepak-bola-inggris-dengan-66-gol.html</loc>
+        <lastmod>2026-12-25T15:35:45+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2138,7 +2156,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2026-12-25T04:47:27+00:00</lastmod>
+        <lastmod>2026-12-25T15:38:37+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2468,7 +2486,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2026-12-25T04:47:27+00:00</lastmod>
+        <lastmod>2026-12-25T15:38:37+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
