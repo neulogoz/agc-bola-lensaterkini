@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2026-12-26T14:52:38+00:00</lastmod>
+        <lastmod>2026-12-26T19:59:38+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -147,6 +147,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bayang-bayang-sanksi-manchester-city-masa-depan-bintang-terancam-dan-rencana-transfer-berantakan.html</loc>
         <lastmod>2026-10-03T03:49:02+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/investasi-jangka-panjang-chelsea-resmi-perpanjang-kontrak-mike-penders-hingga-2033.html</loc>
+        <lastmod>2026-12-26T19:58:42+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1538,7 +1544,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2026-12-26T14:52:38+00:00</lastmod>
+        <lastmod>2026-12-26T19:59:38+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1809,6 +1815,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/hukuman-penjara-quincy-promes-diperpanjang-jadi-delapan-tahun-akibat-kasus-narkoba-dan-penusukan.html</loc>
         <lastmod>2026-12-23T21:07:00+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/rapor-pemain-hull-city-vs-liverpool-rio-ngumoha-tampil-menawan-alexander-isak-meredup.html</loc>
+        <lastmod>2026-12-26T19:57:15+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2173,6 +2185,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://bola.lensaterkini.my.id/berita/menatap-piala-dunia-2027-membedah-kedalaman-skuad-dan-peringkat-50-pemain-terbaik-timnas-wanita-amerika-serikat.html</loc>
+        <lastmod>2026-12-26T19:59:38+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://bola.lensaterkini.my.id/berita/kabar-baik-untuk-napoli-scott-mctominay-kembali-berlatih-usai-jalani-prosedur-jantung.html</loc>
         <lastmod>2026-10-07T23:06:00+00:00</lastmod>
         <changefreq>daily</changefreq>
@@ -2192,7 +2210,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2026-12-26T14:52:38+00:00</lastmod>
+        <lastmod>2026-12-26T19:59:38+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2534,7 +2552,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2026-12-26T14:52:38+00:00</lastmod>
+        <lastmod>2026-12-26T19:59:38+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
