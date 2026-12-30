@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2026-12-30T01:14:39+00:00</lastmod>
+        <lastmod>2026-12-30T11:41:08+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -93,6 +93,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/uji-pengetahuan-sepak-bola-anda-mengukur-seberapa-dalam-wawasan-si-kulit-bundar-lewat-kuis-harian.html</loc>
         <lastmod>2026-12-26T14:49:16+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/tragedi-di-brasil-kiper-santos-diogenes-dilaporkan-hilang-usai-kecelakaan-kapal-maut.html</loc>
+        <lastmod>2026-12-30T11:36:03+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1592,7 +1598,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2026-12-30T01:14:39+00:00</lastmod>
+        <lastmod>2026-12-30T11:41:08+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2276,7 +2282,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2026-12-30T01:14:39+00:00</lastmod>
+        <lastmod>2026-12-30T11:41:08+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2624,7 +2630,13 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2026-12-30T01:14:39+00:00</lastmod>
+        <lastmod>2026-12-30T11:41:08+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/mikel-arteta-puji-bakat-istimewa-max-dowman-siap-jadi-senjata-baru-arsenal.html</loc>
+        <lastmod>2026-12-30T11:39:22+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
