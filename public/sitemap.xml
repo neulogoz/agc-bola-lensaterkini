@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2027-01-01T01:13:22+00:00</lastmod>
+        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -739,6 +739,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-januari-deretan-bintang-sepak-bola-dunia-yang-berpotensi-ganti-kostum.html</loc>
+        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://bola.lensaterkini.my.id/berita/florian-wirtz-bersinar-di-liverpool-namun-tetap-jadi-dilema-taktis-bagi-andoni-iraola.html</loc>
         <lastmod>2026-10-18T03:03:05+00:00</lastmod>
         <changefreq>daily</changefreq>
@@ -759,6 +765,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/legenda-liverpool-jamie-carragher-lunasi-utang-pajak-demi-hindari-ancaman-kebangkrutan.html</loc>
         <lastmod>2026-10-13T18:53:09+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/kabar-duka-sepak-bola-dunia-striker-brasil-arthur-sales-meninggal-dunia-di-usia-24-tahun-usai-cedera-kepala.html</loc>
+        <lastmod>2027-01-01T21:58:11+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1412,7 +1424,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2027-01-01T01:13:22+00:00</lastmod>
+        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1562,7 +1574,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2027-01-01T01:13:22+00:00</lastmod>
+        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2144,7 +2156,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2027-01-01T01:13:22+00:00</lastmod>
+        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2535,6 +2547,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/nostalgia-tradisi-unik-enzo-maresca-ajak-suporter-penuhi-etihad-dengan-pisang-tiup.html</loc>
         <lastmod>2026-10-17T18:14:55+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/mentalitas-pantang-menyerah-alisson-dan-magis-trey-nyoni-antar-liverpool-hajar-aston-villa-5-2.html</loc>
+        <lastmod>2027-01-01T21:57:55+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
