@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://bola.lensaterkini.my.id/</loc>
-        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
+        <lastmod>2027-01-02T04:54:50+00:00</lastmod>
         <changefreq>hourly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -39,6 +39,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bintang-nba-shai-gilgeous-alexander-resmi-beli-saham-atletico-madrid.html</loc>
         <lastmod>2026-10-09T15:02:34+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/geliat-bursa-transfer-isu-manchester-united-gaet-jarell-quansah-dimentahkan-situasi-ait-nouri-dan-elliott-ikut-memanas.html</loc>
+        <lastmod>2027-01-02T04:53:07+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -655,6 +661,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://bola.lensaterkini.my.id/berita/paham-betul-dna-everton-mampukah-david-moyes-hentikan-keterpurukan-the-toffees.html</loc>
+        <lastmod>2027-01-02T04:52:48+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://bola.lensaterkini.my.id/berita/magis-belum-luntur-manu-kone-terkejut-saksikan-kualitas-zinedine-zidane-di-sesi-latihan-prancis.html</loc>
         <lastmod>2026-09-30T23:28:55+00:00</lastmod>
         <changefreq>daily</changefreq>
@@ -897,6 +909,12 @@
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/kembali-bersinar-kontra-sang-mantan-rapor-pemain-tottenham-hotspur-usai-duel-sengit-lawan-coventry-city.html</loc>
         <lastmod>2026-10-19T23:18:53+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bola.lensaterkini.my.id/berita/pochettino-tegaskan-pembahasan-kontrak-luke-shaw-dan-harry-maguire-belum-jadi-prioritas.html</loc>
+        <lastmod>2027-01-02T04:54:50+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1424,7 +1442,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bagi-bagi-uang-kaget-gianni-infantino-janjikan-guyuran-dana-segar-fantastis-untuk-anggota-fifa.html</loc>
-        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
+        <lastmod>2027-01-02T04:54:50+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -1574,7 +1592,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bursa-transfer-memanas-arsenal-dan-man-united-saling-sikut-demi-bintang-porto-man-city-pasang-banderol-gila-haaland.html</loc>
-        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
+        <lastmod>2027-01-02T04:54:50+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
@@ -2156,7 +2174,7 @@
     </url>
     <url>
         <loc>https://bola.lensaterkini.my.id/berita/bikin-merinding-bisikan-rahasia-lamine-yamal-ke-lionel-messi-di-final-piala-dunia-2026-akhirnya-terbongkar.html</loc>
-        <lastmod>2027-01-01T21:58:25+00:00</lastmod>
+        <lastmod>2027-01-02T04:54:50+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
     </url>
